@@ -93,6 +93,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 ## Model Serving & Deployment
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - Runs a self-hosted AI API gateway that forwards OpenAI- and Anthropic-compatible requests through upstream key pools and records prepaid usage.
 - [BentoML](https://github.com/BentoML/BentoML) - Packages Python inference code and model dependencies into deployable API services.
 - [GPUStack](https://github.com/gpustack/gpustack) - Manages GPU resources across machines and schedules model servers on available hardware.
 - [KServe](https://github.com/kserve/kserve) - Deploys model inference services on Kubernetes with support for multiple serving frameworks.
